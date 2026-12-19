@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+*.pmv
+*.pmv.lock
+.vault-*
+.DS_Store
